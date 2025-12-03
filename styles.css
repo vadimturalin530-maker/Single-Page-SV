@@ -1,0 +1,34 @@
+#horLine {
+    border-top: 3px solid black;
+    margin-top: 65px;
+    width: 70%;
+    margin-left: 0%;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+body {
+    margin-left: 65px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Verdana, sans-serif, Helvetica, sans-serif;
+    color: black;
+}
+
+.subject {
+    color: #32cd32
+}
+
+.information {
+    color: #4682B4
+}
+
+a:link {
+    color:#4682B4;
+}
+
+a:visited {
+    color:#4682B4;
+}
+
+a:hover {
+    color:blue;
+}
